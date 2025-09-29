@@ -1,0 +1,125 @@
+/* Fundo floral */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    background: url('download.jpg') repeat;
+    background-size: 150px 150px;
+    padding: 50px;
+    color: #4a0033;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Flores flutuando */
+.flower {
+    position: absolute;
+    top: -50px;
+    font-size: 24px;
+    animation: fall 10s linear infinite;
+    opacity: 0.8;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(100vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+h1 {
+    color: #b30059;
+    margin-bottom: 10px;
+}
+
+#timer {
+    font-size: 18px;
+    font-weight: bold;
+    color: #b30059;
+    margin-bottom: 15px;
+}
+
+.box {
+    background-color: #fff0f6cc;
+    display: inline-block;
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(179, 0, 89, 0.3);
+    max-width: 320px;
+    position: relative;
+    z-index: 2;
+}
+
+input[type="number"] {
+    padding: 12px 15px;
+    width: 220px;
+    margin-bottom: 15px;
+    font-size: 16px;
+    border: 2px solid #ff66b2;
+    border-radius: 8px;
+    outline-color: #b30059;
+    transition: border-color 0.3s ease;
+}
+
+input[type="number"]:focus {
+    border-color: #b30059;
+}
+
+button {
+    padding: 12px 20px;
+    margin: 8px 6px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    background-color: #ff66b2;
+    color: white;
+    font-weight: 600;
+    box-shadow: 0 3px 8px rgba(255, 102, 178, 0.5);
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+button:hover:not(:disabled) {
+    background-color: #b30059;
+    box-shadow: 0 5px 15px rgba(179, 0, 89, 0.7);
+}
+
+button:disabled {
+    background-color: #f5c2d8;
+    cursor: not-allowed;
+    box-shadow: none;
+    color: #a66a8f;
+}
+
+#output {
+    font-size: 20px;
+    font-weight: 700;
+    margin-top: 20px;
+    min-height: 28px;
+    color: #900048;
+}
+
+#numTentativa,
+#recorde {
+    margin-top: 12px;
+    font-weight: 700;
+    color: #b30059;
+}
+
+/* Efeito de acerto e erro */
+body.success {
+    animation: flashGreen 0.5s;
+}
+
+body.fail {
+    animation: flashRed 0.5s;
+}
+
+@keyframes flashGreen {
+    0% { background-color: #d4ffd4; }
+    100% { background-color: transparent; }
+}
+
+@keyframes flashRed {
+    0% { background-color: #ffd4d4; }
+    100% { background-color: transparent; }
+}
